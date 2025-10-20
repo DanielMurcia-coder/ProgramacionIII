@@ -15,6 +15,7 @@ defmodule QuizII do
     {izq,der}= Enum.split(lista, mitad)
     mayor_izq=mayor_elemento(izq)
     mayor_der=mayor_elemento(der)
+
     cond do
       mayor_izq==nil -> mayor_der
       mayor_der==nil -> mayor_izq
